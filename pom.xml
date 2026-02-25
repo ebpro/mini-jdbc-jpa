@@ -13,7 +13,7 @@
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <postgresql.version>42.7.4</postgresql.version>
-        <c3p0.version>0.10.1</c3p0.version>
+        <c3p0.version>0.12.0</c3p0.version>
         <lombok.version>1.18.34</lombok.version>
         <jakarta.persistence-api.version>3.2.0</jakarta.persistence-api.version>
         <hibernate-core.version>6.6.2.Final</hibernate-core.version>
